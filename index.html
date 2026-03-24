@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ryan Belguendouz — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Le thème est appliqué avant le rendu via script.js (en tête de fichier) -->
+  <script src="script.js"></script>
+</head>
+<body>
+
+<!-- ========================
+     NAVIGATION
+========================= -->
+<nav>
+  <a class="nav-logo" href="#">R.BELGUENDOUZ</a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Changer de thème">
+      <!-- Icône soleil (mode clair) -->
+      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5"/>
+        <line x1="12" y1="1"  x2="12" y2="3"/>
+        <line x1="12" y1="21" x2="12" y2="23"/>
+        <line x1="4.22"  y1="4.22"  x2="5.64"  y2="5.64"/>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+        <line x1="1"  y1="12" x2="3"  y2="12"/>
+        <line x1="21" y1="12" x2="23" y2="12"/>
+        <line x1="4.22"  y1="19.78" x2="5.64"  y2="18.36"/>
+        <line x1="18.36" y1="5.64"  x2="19.78" y2="4.22"/>
+      </svg>
+      <!-- Icône lune (mode sombre) -->
+      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+      </svg>
+    </button>
+  </div>
+</nav>
+
+<!-- ========================
+     HERO
+========================= -->
+<section class="hero" id="home">
+  <p class="hero-eyebrow fade-up fade-up-1">BTS SIO — Option SLAM · Nantes</p>
+  <h1 class="fade-up fade-up-2">Ryan<br><em>Belguendouz</em></h1>
+  <p class="hero-desc fade-up fade-up-3">
+    Étudiant en BTS SIO spécialité SLAM au Lycée La Colinière de Nantes.
+    Je conçois des interfaces web, automatise avec Python et explore la logique de jeu sur Unreal Engine 5.
+  </p>
+  <div class="hero-actions fade-up fade-up-4">
+    <a href="#projects" class="btn-primary">Voir mes projets →</a>
+    <a href="mailto:ryanbel.2006@gmail.com" class="btn-ghost">Me contacter</a>
+  </div>
+  <div class="hero-scroll fade-up fade-up-5">
+    <div class="scroll-line"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<!-- ========================
+     À PROPOS
+========================= -->
+<section id="about">
+  <p class="section-label">01 — À propos</p>
+  <div class="about-grid">
+
+    <div class="about-text">
+      <h2>Bonjour, c'est Ryan.</h2>
+      <p>
+        Jeune passionné d'informatique, je développe mes compétences en développement web,
+        scripting Python et création de systèmes interactifs. J'aime comprendre comment les
+        choses fonctionnent et construire des solutions concrètes.
+      </p>
+      <p>
+        Curieux et à l'apprentissage rapide, je cherche à contribuer à des projets innovants
+        tout en consolidant mon expérience technique lors de mon stage.
+      </p>
+      <div class="about-interests">
+        <span class="interest-chip">🎹 Piano</span>
+        <span class="interest-chip">🎵 Rap · FL Studio</span>
+        <span class="interest-chip">🎨 Photoshop</span>
+        <span class="interest-chip">💪 Musculation</span>
+        <span class="interest-chip">💻 Informatique</span>
+      </div>
+    </div>
+
+    <div class="about-info">
+      <div class="info-row">
+        <span class="label">Nom</span>
+        <span class="value">Ryan Belguendouz</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Formation</span>
+        <span class="value">BTS SIO — SLAM</span>
+      </div>
+      <div class="info-row">
+        <span class="label">École</span>
+        <span class="value">La Colinière, Nantes</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Disponible</span>
+        <span class="value">Stage 1ère année</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Langues</span>
+        <span class="value">Français · Anglais B2</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Téléphone</span>
+        <span class="value">07 68 59 90 42</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================
+     COMPÉTENCES
+========================= -->
+<section id="skills">
+  <p class="section-label">02 — Compétences</p>
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <div class="skill-icon blue">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+        </svg>
+      </div>
+      <h3>Front-end web</h3>
+      <p>Intégration responsive, frameworks CSS modernes, animations.</p>
+      <div class="skill-tags">
+        <span class="tag solid">HTML / CSS</span>
+        <span class="tag solid">Bootstrap</span>
+        <span class="tag solid">Tailwind</span>
+        <span class="tag">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon green">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <h3>Python</h3>
+      <p>Algorithmique, scripts d'automatisation, programmation orientée objet.</p>
+      <div class="skill-tags">
+        <span class="tag solid">Python 3</span>
+        <span class="tag">Algorithmique</span>
+        <span class="tag">POO</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon amber">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="12" cy="5" rx="9" ry="3"/>
+          <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+          <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+        </svg>
+      </div>
+      <h3>Back-end & BDD</h3>
+      <p>Développement serveur, bases de données, gestion de projet.</p>
+      <div class="skill-tags">
+        <span class="tag">PHP</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Jira</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon purple">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/>
+        </svg>
+      </div>
+      <h3>Unreal Engine 5</h3>
+      <p>Blueprints visuels, logique de jeu, prototypage d'interactions.</p>
+      <div class="skill-tags">
+        <span class="tag solid">Blueprints</span>
+        <span class="tag">UE5</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon red">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <path d="M8 21h8M12 17v4"/>
+        </svg>
+      </div>
+      <h3>Outils & IDE</h3>
+      <p>Environnements de développement, versionnement, design graphique.</p>
+      <div class="skill-tags">
+        <span class="tag">VS Code</span>
+        <span class="tag">JetBrains</span>
+        <span class="tag">Git</span>
+        <span class="tag">Photoshop</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon green">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      </div>
+      <h3>Savoir-être</h3>
+      <p>Qualités développées en formation et en autonomie.</p>
+      <div class="skill-tags">
+        <span class="tag">Travail en équipe</span>
+        <span class="tag">Adaptabilité</span>
+        <span class="tag">Curiosité</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================
+     PROJETS
+========================= -->
+<section id="projects">
+  <p class="section-label">03 — Projets</p>
+  <div class="projects-list">
+
+    <a href="#" class="project-row">
+      <span class="project-num">01</span>
+      <div class="project-info">
+        <h3>Portfolio personnel</h3>
+        <p>Conception et intégration d'un portfolio responsive en HTML/CSS from scratch.</p>
+      </div>
+      <div class="project-badges">
+        <span class="badge blue">HTML/CSS</span>
+      </div>
+    </a>
+
+    <a href="#" class="project-row">
+      <span class="project-num">02</span>
+      <div class="project-info">
+        <h3>VeloVolt — Système connecté Arduino</h3>
+        <p>Recharge de téléphone via vélo d'appartement. Transmission de données (tension, intensité, cadence) vers une interface web via Arduino.</p>
+      </div>
+      <div class="project-badges">
+        <span class="badge amber">Arduino</span>
+        <span class="badge blue">Web</span>
+        <span class="badge green">Python</span>
+      </div>
+    </a>
+
+    <a href="#" class="project-row">
+      <span class="project-num">03</span>
+      <div class="project-info">
+        <h3>Application CRUD — BDD</h3>
+        <p>Gestionnaire de données avec interface web, back-end PHP et base SQL.</p>
+      </div>
+      <div class="project-badges">
+        <span class="badge amber">PHP</span>
+        <span class="badge amber">SQL</span>
+        <span class="badge blue">JS</span>
+      </div>
+    </a>
+
+    <a href="#" class="project-row">
+      <span class="project-num">04</span>
+      <div class="project-info">
+        <h3>Prototype jeu — Blueprints UE5</h3>
+        <p>Mini-jeu 3D avec système de déplacement et interactions visuelles en Blueprints.</p>
+      </div>
+      <div class="project-badges">
+        <span class="badge purple">Blueprints</span>
+        <span class="badge purple">UE5</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ========================
+     PARCOURS
+========================= -->
+<section id="parcours">
+  <p class="section-label">04 — Parcours</p>
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <p class="timeline-meta">Sept. 2025 → Juin 2027 — En cours</p>
+      <h3>BTS SIO — Option SLAM · La Colinière, Nantes</h3>
+      <p>Développement d'un portfolio HTML/CSS, apprentissage des bases de données, gestion de projets avec Jira. Stage : projet de communication matériel/logiciel.</p>
+      <div class="timeline-tags">
+        <span class="tag">PHP</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">SQL</span>
+        <span class="tag">HTML/CSS</span>
+        <span class="tag">Jira</span>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <p class="timeline-meta">Sept. 2021 → Juin 2025</p>
+      <h3>Bac STI2D — Spécialité SIN · Lycée François Truffaut, Challans</h3>
+      <p>Sciences de l'ingénieur du numérique. Projet VeloVolt : système connecté permettant de recharger un téléphone via un vélo d'appartement avec récupération de données en temps réel.</p>
+      <div class="timeline-tags">
+        <span class="tag">Algorithmes</span>
+        <span class="tag">POO</span>
+        <span class="tag">Réseaux</span>
+        <span class="tag">Arduino</span>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <p class="timeline-meta">Mai 2020 — Stage</p>
+      <h3>Stagiaire · Hyper U Technologie, Challans</h3>
+      <p>Réparation et maintenance de machines, compréhension des systèmes informatiques de l'entreprise, participation au dépannage technique.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================
+     CONTACT
+========================= -->
+<section id="contact" style="padding-bottom: 4rem;">
+  <p class="section-label">05 — Contact</p>
+  <div class="contact-box">
+    <h2>Travaillons<br>ensemble.</h2>
+    <p>Vous cherchez un stagiaire motivé en développement web ou logiciel ? Je suis disponible et prêt à m'investir dans un projet concret.</p>
+    <div class="contact-links">
+      <a href="mailto:ryanbel.2006@gmail.com" class="contact-link">ryanbel.2006@gmail.com</a>
+      <a href="tel:0768599042" class="contact-link">07 68 59 90 42</a>
+      <span class="contact-link" style="cursor:default; border-bottom:none;">Nantes, France</span>
+    </div>
+    <a href="mailto:ryanbel.2006@gmail.com" class="btn-light">Envoyer un message →</a>
+  </div>
+</section>
+
+<!-- ========================
+     FOOTER
+========================= -->
+<footer>
+  <span>© 2025 — Ryan Belguendouz</span>
+  <span>BTS SIO · SLAM · Nantes</span>
+</footer>
+
+</body>
+</html>
